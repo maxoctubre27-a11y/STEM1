@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CEREBRO – Plataforma Educativa</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <h1>🧠 CEREBRO</h1>
+  <p class="subtitulo">Aprende, practica y mejora</p>
+
+  <!-- ZONA DOCENTE -->
+  <section>
+    <h2>👩‍🏫 Zona del docente</h2>
+    <p>Escribe aquí el ejercicio:</p>
+    <input id="ejercicio" placeholder="Ejemplo: 8 x 7">
+    <input id="respuesta-correcta" placeholder="Respuesta correcta">
+  </section>
+
+  <!-- ZONA ESTUDIANTE -->
+  <section>
+    <h2>📘 Zona del estudiante</h2>
+    <p id="mostrar-ejercicio">Aquí aparecerá el ejercicio</p>
+    <input id="respuesta-alumno" placeholder="Tu respuesta">
+    <button onclick="revisar()">Revisar</button>
+  </section>
+
+  <div id="resultado"></div>
+
+  <button onclick="generarEjercicio()">Practicar otro ejercicio</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
